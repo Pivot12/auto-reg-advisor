@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastRun": "2026-11-28T17:25:45.796Z",
+    "lastRun": "2026-11-29T17:30:28.869Z",
     "sourcesMonitored": 9
   },
   "sources": [
@@ -9,16 +9,16 @@
       "name": "US NHTSA (Laws & Regulations)",
       "region": "North America",
       "url": "https://www.nhtsa.gov/laws-regulations",
-      "lastChecked": "2026-11-28T17:25:45.796Z",
-      "status": "changed",
-      "delta": 47
+      "lastChecked": "2026-11-29T17:30:28.869Z",
+      "status": "unchanged",
+      "delta": 0
     },
     {
       "key": "US_EPA",
       "name": "US EPA (Vehicle & Engine Emissions)",
       "region": "North America",
       "url": "https://www.epa.gov/regulations-emissions-vehicles-and-engines",
-      "lastChecked": "2026-11-28T17:25:45.796Z",
+      "lastChecked": "2026-11-29T17:30:28.869Z",
       "status": "unchanged",
       "delta": 0
     },
@@ -27,7 +27,7 @@
       "name": "EU Commission (Automotive Industry)",
       "region": "European Union",
       "url": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry_en",
-      "lastChecked": "2026-11-28T17:25:45.796Z",
+      "lastChecked": "2026-11-29T17:30:28.869Z",
       "status": "unchanged",
       "delta": 0
     },
@@ -36,7 +36,7 @@
       "name": "UNECE (Vehicle Regulations / WP.29)",
       "region": "Global",
       "url": "https://unece.org/transport/vehicle-regulations",
-      "lastChecked": "2026-11-28T17:25:45.796Z",
+      "lastChecked": "2026-11-29T17:30:28.869Z",
       "status": "changed",
       "delta": 0
     },
@@ -45,48 +45,76 @@
       "name": "ACEA (EU Auto Manufacturers Assn.)",
       "region": "European Union",
       "url": "https://www.acea.auto/regulations/",
-      "lastChecked": "2026-11-28T17:25:45.796Z",
-      "status": "changed",
-      "delta": -299
+      "lastChecked": "2026-11-29T17:30:28.869Z",
+      "status": "unchanged",
+      "delta": 0
     },
     {
       "key": "UK_VCA",
       "name": "UK Vehicle Certification Agency",
       "region": "United Kingdom",
       "url": "https://www.vehicle-certification-agency.gov.uk/",
-      "lastChecked": "2026-11-28T17:25:45.796Z",
+      "lastChecked": "2026-11-29T17:30:28.869Z",
       "status": "changed",
-      "delta": 411
+      "delta": -411
     },
     {
       "key": "JAPAN_MLIT",
       "name": "Japan MLIT",
       "region": "Japan",
       "url": "https://www.mlit.go.jp/en/",
-      "lastChecked": "2026-11-28T17:25:45.796Z",
-      "status": "changed",
-      "delta": 47
+      "lastChecked": "2026-11-29T17:30:28.869Z",
+      "status": "unchanged",
+      "delta": 0
     },
     {
       "key": "INDIA_MORTH",
       "name": "India MoRTH",
       "region": "India",
       "url": "https://morth.nic.in/",
-      "lastChecked": "2026-11-28T17:25:45.796Z",
+      "lastChecked": "2026-11-29T17:30:28.869Z",
       "status": "changed",
-      "delta": 294694
+      "delta": -963
     },
     {
       "key": "AUSTRALIA",
       "name": "Australia Dept. of Infrastructure (Vehicle Design)",
       "region": "Australia",
       "url": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation",
-      "lastChecked": "2026-11-28T17:25:45.796Z",
+      "lastChecked": "2026-11-29T17:30:28.869Z",
       "status": "changed",
-      "delta": -100
+      "delta": -402569
     }
   ],
   "changes": [
+    {
+      "date": "2026-11-29",
+      "region": "Global",
+      "authority": "UNECE (Vehicle Regulations / WP.29)",
+      "url": "https://unece.org/transport/vehicle-regulations",
+      "note": "Page content changed (+0 characters since the last check). Review the source for the update."
+    },
+    {
+      "date": "2026-11-29",
+      "region": "United Kingdom",
+      "authority": "UK Vehicle Certification Agency",
+      "url": "https://www.vehicle-certification-agency.gov.uk/",
+      "note": "Page content changed (-411 characters since the last check). Review the source for the update."
+    },
+    {
+      "date": "2026-11-29",
+      "region": "India",
+      "authority": "India MoRTH",
+      "url": "https://morth.nic.in/",
+      "note": "Page content changed (-963 characters since the last check). Review the source for the update."
+    },
+    {
+      "date": "2026-11-29",
+      "region": "Australia",
+      "authority": "Australia Dept. of Infrastructure (Vehicle Design)",
+      "url": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation",
+      "note": "Page content changed (-402569 characters since the last check). Review the source for the update."
+    },
     {
       "date": "2026-11-28",
       "region": "North America",
@@ -757,34 +785,6 @@
       "region": "Global",
       "authority": "UNECE (Vehicle Regulations / WP.29)",
       "url": "https://unece.org/transport/vehicle-regulations",
-      "note": "Page content changed (+0 characters since the last check). Review the source for the update."
-    },
-    {
-      "date": "2026-11-08",
-      "region": "European Union",
-      "authority": "ACEA (EU Auto Manufacturers Assn.)",
-      "url": "https://www.acea.auto/regulations/",
-      "note": "Page content changed (+304 characters since the last check). Review the source for the update."
-    },
-    {
-      "date": "2026-11-08",
-      "region": "United Kingdom",
-      "authority": "UK Vehicle Certification Agency",
-      "url": "https://www.vehicle-certification-agency.gov.uk/",
-      "note": "Page content changed (-411 characters since the last check). Review the source for the update."
-    },
-    {
-      "date": "2026-11-08",
-      "region": "India",
-      "authority": "India MoRTH",
-      "url": "https://morth.nic.in/",
-      "note": "Page content changed (+0 characters since the last check). Review the source for the update."
-    },
-    {
-      "date": "2026-11-08",
-      "region": "Australia",
-      "authority": "Australia Dept. of Infrastructure (Vehicle Design)",
-      "url": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation",
       "note": "Page content changed (+0 characters since the last check). Review the source for the update."
     }
   ]
