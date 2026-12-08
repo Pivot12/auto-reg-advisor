@@ -1,8 +1,8 @@
-Title: Vehicle design regulation | Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts
+Title: Vehicle design regulation
 
 URL Source: https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation
 
-Published Time: Mon, 07 Dec 2026 22:05:31 GMT
+Published Time: Tue, 08 Dec 2026 21:00:21 GMT
 
 Markdown Content:
 [Skip to main content](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation#main-content)
@@ -738,7 +738,7 @@ Mobile MENU
             *   [Current consultations](https://www.infrastructure.gov.au/territories-regions/territories/jervis-bay-territory/jervis-bay-territory-current-consultations)
             *   [Economic development](https://www.infrastructure.gov.au/territories-regions-cities/territories/jervis-bay-territory/economic-development)
             *   [History of Jervis Bay](https://www.infrastructure.gov.au/territories-regions-cities/territories/jervis-bay-territory/history-jervis-bay)
-            *   [Jervis Bay Total Fire Bans](https://www.infrastructure.gov.au/territories-regions-cities/territories/jervis-bay-territory/total-fire-bans)
+            *   [Jervis Bay Total Fire Bans](https://www.infrastructure.gov.au/territories-regions/territories/jervis-bay-territory/jervis-bay-total-fire-bans)
             *   [Jervis Bay community bulletins](https://www.infrastructure.gov.au/territories-regions/territories/jervis-bay-territory/jervis-bay-community-bulletins)Expand _Jervis Bay community bulletins_ sub menu
                 *   [Community Bulletins 2026](https://www.infrastructure.gov.au/territories-regions/territories/jervis-bay-territory/jervis-bay-community-bulletins/jervis-bay-territory-community-bulletins-2026)
                 *   [Community Bulletins 2025](https://www.infrastructure.gov.au/territories-regions/territories/jervis-bay-territory/jervis-bay-community-bulletins/community-bulletins-2025)
@@ -1975,7 +1975,7 @@ _Aboriginal and Torres Strait Islander people are advised that this website may 
             *   [Current consultations](https://www.infrastructure.gov.au/territories-regions/territories/jervis-bay-territory/jervis-bay-territory-current-consultations)
             *   [Economic development](https://www.infrastructure.gov.au/territories-regions-cities/territories/jervis-bay-territory/economic-development)
             *   [History of Jervis Bay](https://www.infrastructure.gov.au/territories-regions-cities/territories/jervis-bay-territory/history-jervis-bay)
-            *   [Jervis Bay Total Fire Bans](https://www.infrastructure.gov.au/territories-regions-cities/territories/jervis-bay-territory/total-fire-bans)
+            *   [Jervis Bay Total Fire Bans](https://www.infrastructure.gov.au/territories-regions/territories/jervis-bay-territory/jervis-bay-total-fire-bans)
             *   [Jervis Bay community bulletins](https://www.infrastructure.gov.au/territories-regions/territories/jervis-bay-territory/jervis-bay-community-bulletins)
                 *   [Community Bulletins 2026](https://www.infrastructure.gov.au/territories-regions/territories/jervis-bay-territory/jervis-bay-community-bulletins/jervis-bay-territory-community-bulletins-2026)
                 *   [Community Bulletins 2025](https://www.infrastructure.gov.au/territories-regions/territories/jervis-bay-territory/jervis-bay-community-bulletins/community-bulletins-2025)

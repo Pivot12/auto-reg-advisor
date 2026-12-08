@@ -186,11 +186,11 @@ search
 
 Acura Audi Bentley BMW BMW Motorcycles BRP Can-Am Buick Cadillac Chevrolet Chicago Scooter Chrysler Dodge Ducati Motorcycles Ferrari FIAT Ford Freightliner Freightliner Sprinter Genuine Scooters
 
-GMC Harley-Davidson Hino Honda Honda Motorcycles Hummer Hyundai Infiniti Jaguar Jeep Kawasaki Kia KTM Motorcycles Land Rover Lexus Lincoln Lucid Mack Trucks Maserati
+GMC Harley-Davidson Hino Honda Honda Motorcycles Hummer Hyundai Infiniti Jaguar Jeep Kawasaki Kenworth Kia KTM Motorcycles Land Rover Lexus Lincoln Lucid Mack Trucks
 
-Mazda Mercedes-Benz Mercedes-Benz Sprinter Mercury MINI Mitsubishi Navistar Nissan Nova Bus Oldsmobile Polaris Polestar Pontiac Porsche Prevost ProMaster RAM Rivian Saab
+Maserati Mazda Mercedes-Benz Mercedes-Benz Sprinter Mercury MINI Mitsubishi Navistar Nissan Nova Bus Oldsmobile Peterbilt Polaris Polestar Pontiac Porsche Prevost ProMaster RAM
 
-Saturn Scion SMART Sterling Subaru Suzuki Motorcycles Tesla Thomas Built Bus Toyota Triumph Unimog Volkswagen Volvo Volvo Bus Volvo Trucks Western Star Yamaha Motorcycles
+Rivian Saab Saturn Scion SMART Sterling Subaru Suzuki Motorcycles Tesla Thomas Built Bus Toyota Triumph Unimog Volkswagen Volvo Volvo Bus Volvo Trucks Western Star Yamaha Motorcycles
 
 ## NHTSA Information
 
