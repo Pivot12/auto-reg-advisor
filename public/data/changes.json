@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastRun": "2026-12-11T02:25:15.428Z",
+    "lastRun": "2026-12-12T02:17:07.043Z",
     "sourcesMonitored": 9
   },
   "sources": [
@@ -9,8 +9,8 @@
       "name": "US NHTSA (Laws & Regulations)",
       "region": "North America",
       "url": "https://www.nhtsa.gov/laws-regulations",
-      "lastChecked": "2026-12-11T02:25:15.428Z",
-      "status": "unchanged",
+      "lastChecked": "2026-12-12T02:17:07.043Z",
+      "status": "error",
       "delta": 0
     },
     {
@@ -18,7 +18,7 @@
       "name": "US EPA (Vehicle & Engine Emissions)",
       "region": "North America",
       "url": "https://www.epa.gov/regulations-emissions-vehicles-and-engines",
-      "lastChecked": "2026-12-11T02:25:15.428Z",
+      "lastChecked": "2026-12-12T02:17:07.043Z",
       "status": "error",
       "delta": 0
     },
@@ -27,8 +27,8 @@
       "name": "EU Commission (Automotive Industry)",
       "region": "European Union",
       "url": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry_en",
-      "lastChecked": "2026-12-11T02:25:15.428Z",
-      "status": "unchanged",
+      "lastChecked": "2026-12-12T02:17:07.043Z",
+      "status": "error",
       "delta": 0
     },
     {
@@ -36,8 +36,8 @@
       "name": "UNECE (Vehicle Regulations / WP.29)",
       "region": "Global",
       "url": "https://unece.org/transport/vehicle-regulations",
-      "lastChecked": "2026-12-11T02:25:15.428Z",
-      "status": "changed",
+      "lastChecked": "2026-12-12T02:17:07.043Z",
+      "status": "error",
       "delta": 0
     },
     {
@@ -45,26 +45,26 @@
       "name": "ACEA (EU Auto Manufacturers Assn.)",
       "region": "European Union",
       "url": "https://www.acea.auto/regulations/",
-      "lastChecked": "2026-12-11T02:25:15.428Z",
-      "status": "changed",
-      "delta": 304
+      "lastChecked": "2026-12-12T02:17:07.043Z",
+      "status": "error",
+      "delta": 0
     },
     {
       "key": "UK_VCA",
       "name": "UK Vehicle Certification Agency",
       "region": "United Kingdom",
       "url": "https://www.vehicle-certification-agency.gov.uk/",
-      "lastChecked": "2026-12-11T02:25:15.428Z",
-      "status": "changed",
-      "delta": -411
+      "lastChecked": "2026-12-12T02:17:07.043Z",
+      "status": "error",
+      "delta": 0
     },
     {
       "key": "JAPAN_MLIT",
       "name": "Japan MLIT",
       "region": "Japan",
       "url": "https://www.mlit.go.jp/en/",
-      "lastChecked": "2026-12-11T02:25:15.428Z",
-      "status": "unchanged",
+      "lastChecked": "2026-12-12T02:17:07.043Z",
+      "status": "error",
       "delta": 0
     },
     {
@@ -72,17 +72,17 @@
       "name": "India MoRTH",
       "region": "India",
       "url": "https://morth.nic.in/",
-      "lastChecked": "2026-12-11T02:25:15.428Z",
-      "status": "changed",
-      "delta": 1
+      "lastChecked": "2026-12-12T02:17:07.043Z",
+      "status": "error",
+      "delta": 0
     },
     {
       "key": "AUSTRALIA",
       "name": "Australia Dept. of Infrastructure (Vehicle Design)",
       "region": "Australia",
       "url": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation",
-      "lastChecked": "2026-12-11T02:25:15.428Z",
-      "status": "changed",
+      "lastChecked": "2026-12-12T02:17:07.043Z",
+      "status": "error",
       "delta": 0
     }
   ],
