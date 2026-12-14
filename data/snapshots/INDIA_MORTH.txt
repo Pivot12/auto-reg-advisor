@@ -4,8 +4,6 @@ URL Source: https://morth.nic.in/
 
 Final URL: https://morth.gov.in/#/
 
-Warning: Target URL returned error 400: Bad Request
-
 Markdown Content:
 ![Image 1: Ministry of Road Transport and Highways, Government of India](https://morth.gov.in/assets/images/govtlogo.svg)[Government of India # Ministry of Road Transport and Highways](https://morth.gov.in/#/ "MoRTH")
 
@@ -335,7 +333,7 @@ This Website belongs to Ministry of Road Transport and Highways, Government of I
 
 [![Image 75: MyGov - Meri Sarkar](https://morth.gov.in/assets/images/mygovmerisarkar.webp)](https://www.mygov.in/)[![Image 76: National Portal Of India](https://morth.gov.in/assets/images/indiaportal.svg)](https://www.india.gov.in/)
 
-Last Updated On: Dec 12, 2026
+Last Updated On: Dec 13, 2026
 
 This website uses cookies to provide a better user experience.
 
