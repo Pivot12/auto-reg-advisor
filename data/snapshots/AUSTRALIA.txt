@@ -1,8 +1,8 @@
-Title: Vehicle design regulation
+Title: Vehicle design regulation | Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts
 
 URL Source: https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation
 
-Published Time: Sat, 12 Dec 2026 16:06:02 GMT
+Published Time: Wed, 16 Dec 2026 03:59:51 GMT
 
 Markdown Content:
 [Skip to main content](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation#main-content)
@@ -41,17 +41,6 @@ Mobile MENU
 
         *   [Airports](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports)Expand _Airports_ sub menu
             *   [Demand Management at Sydney Airport](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/demand-management-sydney-airport)
-            *   [About Western Sydney International (Nancy-Bird Walton) Airport](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/about-western-sydney-international-nancy-bird-walton-airport)Expand _About Western Sydney International (Nancy-Bird Walton) Airport_ sub menu
-                *   [Airport Plan](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/western-sydney-international-airport/wsi-airport-plan)
-                *   [Environment and heritage](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/western-sydney-international-airport/wsi-environment-and-heritage)Expand _Environment and heritage_ sub menu
-                    *   [Biodiversity Offset Delivery Plan](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/western-sydney-international-airport/environment-and-heritage/wsi-biodiversity-offset-delivery-plan)
-                    *   [Environmental Impact Statement](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/western-sydney-international-airport/environment-and-heritage/wsi-environmental-impact-statement)
-
-                *   [Transport and Planning](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/western-sydney-international-airport/wsi-transport-and-planning)
-                *   [Resources](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/western-sydney-international-airport/wsi-resources)
-                *   [WSI Flight paths](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/western-sydney-international-airport/western-sydney-international-airport-flight-paths)
-                *   [WSI Noise Insulation Program](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/western-sydney-international-airport/western-sydney-international-airport-noise-insulation-program)
-
             *   [Aircraft noise](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/aircraft-noise)Expand _Aircraft noise_ sub menu
                 *   [Aircraft noise regulations](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/aircraft-noise/aircraft-noise-regulations)
                 *   [Airport curfews](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/aircraft-noise/airport-curfews)Expand _Airport curfews_ sub menu
@@ -298,7 +287,26 @@ Mobile MENU
             *   [Tamworth Airport](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/pfas-airports-investigation-program/tamworth-airport)
             *   [Townsville Airport](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/pfas-airports-investigation-program/townsville-airport)
 
-    *   [Western Sydney International Airport](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/about-western-sydney-international-nancy-bird-walton-airport)
+    *   [Western Sydney International Airport](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/western-sydney-international-airport/about-western-sydney-international-nancy-bird-walton-airport)Expand _Western Sydney International Airport_ sub menu
+        *   [About Western Sydney International (Nancy-Bird Walton) Airport](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/western-sydney-international-airport/about-western-sydney-international-nancy-bird-walton-airport)Expand _About Western Sydney International (Nancy-Bird Walton) Airport_ sub menu
+            *   [Airport Plan](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/about-western-sydney-international-nancy-bird-walton-airport/wsi-airport-plan)
+            *   [Environment and heritage](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/western-sydney-international-airport/wsi-environment-and-heritage)Expand _Environment and heritage_ sub menu
+                *   [Biodiversity Offset Delivery Plan](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/western-sydney-international-airport/environment-and-heritage/wsi-biodiversity-offset-delivery-plan)
+
+            *   [Transport and planning](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/about-western-sydney-international-nancy-bird-walton-airport/wsi-transport-and-planning)
+            *   [Resources](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/western-sydney-international-airport/wsi-resources)
+            *   [Flight paths](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/western-sydney-international-airport/about-western-sydney-international-nancy-bird-walton-airport/western-sydney-international-nancy-bird-walton-airport-flight-paths)
+            *   [Noise Insulation Program](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/about-western-sydney-international-nancy-bird-walton-airport/western-sydney-international-airport-noise-insulation-program)
+
+        *   [WSI Environmental Impact Statement](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/western-sydney-international-airport/wsi-environmental-impact-statement)Expand _WSI Environmental Impact Statement_ sub menu
+            *   [Draft Environmental Impact Statement 1985](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/western-sydney-international-airport/wsi-environmental-impact-statement/draft-environmental-impact-statement-1985)
+            *   [Draft Environmental Impact Statement 1997 to 1999](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/western-sydney-international-airport/wsi-environmental-impact-statement/draft-environmental-impact-statement-1997-1999)
+            *   [Draft Environmental Impact Statement 2015](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/western-sydney-international-airport/wsi-environmental-impact-statement/draft-environmental-impact-statement-2015)
+            *   [Draft Environmental Impact Statement—2023](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/western-sydney-international-airport/wsi-environmental-impact-statement/draft-environmental-impact-statement-2023)
+            *   [Environmental Impact Statement 2016](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/western-sydney-international-airport/wsi-environmental-impact-statement/environmental-impact-statement-2016)
+            *   [Final Environmental Impact Statement—2024](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/western-sydney-international-airport/wsi-environmental-impact-statement/final-environmental-impact-statement-2024)
+            *   [Supplement to the Draft Environmental Impact Statement 1999](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/western-sydney-international-airport/wsi-environmental-impact-statement/supplement-draft-environmental-impact-statement-1999)
+
     *   [Brisbane 2032 Olympic and Paralympic Games](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/brisbane-2032-olympic-paralympic-games)
     *   [Freight](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/freight)Expand _Freight_ sub menu
         *   [Air freight](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/freight/air-freight)
@@ -1070,7 +1078,7 @@ Mobile MENU
         *   [Community radio](https://www.infrastructure.gov.au/media-technology-communications/radio/community-radio)
         *   [Digital radio](https://www.infrastructure.gov.au/media-technology-communications/radio/digital-radio)
 
-    *   [Spectrum](https://www.infrastructure.gov.au/media-communications-arts/spectrum)Expand _Spectrum_ sub menu
+    *   [Spectrum](https://www.infrastructure.gov.au/media-communications/spectrum)Expand _Spectrum_ sub menu
         *   [5G and EME](https://www.infrastructure.gov.au/media-communications-arts/spectrum/5g-and-eme)Expand _5G and EME_ sub menu
             *   [The Science of Safe Connection](https://www.infrastructure.gov.au/media-communications-arts/spectrum/5g-and-eme/science-safe-connection)
             *   [Researched](https://www.infrastructure.gov.au/media-communications-arts/spectrum/5g-and-eme/researched)
@@ -1098,15 +1106,14 @@ Mobile MENU
 
         *   [Interference to radio communications](https://www.infrastructure.gov.au/media-technology-communications/spectrum/interference-radio-communications)
         *   [International radiocommunications](https://www.infrastructure.gov.au/media-communications/spectrum/international-radiocommunications)
-        *   [Spectrum allocations](https://www.infrastructure.gov.au/media-communications-arts/spectrum/spectrum-allocations)Expand _Spectrum allocations_ sub menu
-            *   [26 GHz Band](https://www.infrastructure.gov.au/media-communications-arts/spectrum/spectrum-allocations/26-ghz-band)
-            *   [3.4-4.0 GHz Band](https://www.infrastructure.gov.au/media-communications-arts/spectrum/spectrum-allocations/34-40-ghz-band)
-            *   [3.6 GHz Band](https://www.infrastructure.gov.au/media-communications-arts/spectrum/spectrum-allocations/36-ghz-band)
-            *   [850/900 MHz Band](https://www.infrastructure.gov.au/media-communications-arts/spectrum/spectrum-allocations/850900-mhz-band)
-            *   [Multiband residual lots auction](https://www.infrastructure.gov.au/media-communications-arts/spectrum/spectrum-allocations/multiband-residual-lots-auction)
+        *   [Spectrum allocations](https://www.infrastructure.gov.au/media-communications/spectrum/spectrum-allocations)Expand _Spectrum allocations_ sub menu
+            *   [2 GHz mobile-satellite service](https://www.infrastructure.gov.au/media-communications/spectrum/spectrum-allocations/2-ghz-mobile-satellite-service)Expand _2 GHz mobile-satellite service_ sub menu
+                *   [Ministerial Policy Statement for the Universal Outdoor Mobile Obligation](https://www.infrastructure.gov.au/media-communications/spectrum/spectrum-allocations/2-ghz-mobile-satellite-service/ministerial-policy-statement-universal-outdoor-mobile-obligation)
 
-        *   [Spectrum reform](https://www.infrastructure.gov.au/media-technology-communications/spectrum/spectrum-reform)Expand _Spectrum reform_ sub menu
-            *   [Spectrum review](https://www.infrastructure.gov.au/media-communications/spectrum/spectrum-reform/spectrum-review)
+            *   [26 GHz Band](https://www.infrastructure.gov.au/media-communications-arts/spectrum/spectrum-allocations/26-ghz-band)
+            *   [3.4-4.0 GHz Band](https://www.infrastructure.gov.au/media-communications/spectrum/spectrum-allocations/34-40-ghz-band)
+            *   [850/900 MHz Band](https://www.infrastructure.gov.au/media-communications-arts/spectrum/spectrum-allocations/850900-mhz-band)
+            *   [Expiring spectrum licences](https://www.infrastructure.gov.au/media-communications/spectrum/spectrum-allocations/expiring-spectrum-licences)
 
     *   [5G and EME](https://www.infrastructure.gov.au/media-technology-communications/spectrum/5g-eme)
     *   [Television](https://www.infrastructure.gov.au/media-communications/television)Expand _Television_ sub menu
@@ -1282,12 +1289,11 @@ _Aboriginal and Torres Strait Islander people are advised that this website may 
                 *   [Airport Plan](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/western-sydney-international-airport/wsi-airport-plan)
                 *   [Environment and heritage](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/western-sydney-international-airport/wsi-environment-and-heritage)
                     *   [Biodiversity Offset Delivery Plan](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/western-sydney-international-airport/environment-and-heritage/wsi-biodiversity-offset-delivery-plan)
-                    *   [Environmental Impact Statement](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/western-sydney-international-airport/environment-and-heritage/wsi-environmental-impact-statement)
 
                 *   [Transport and Planning](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/western-sydney-international-airport/wsi-transport-and-planning)
                 *   [Resources](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/western-sydney-international-airport/wsi-resources)
-                *   [WSI Flight paths](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/western-sydney-international-airport/western-sydney-international-airport-flight-paths)
                 *   [WSI Noise Insulation Program](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/western-sydney-international-airport/western-sydney-international-airport-noise-insulation-program)
+                *   [Western Sydney International (Nancy-Bird Walton) Airport flight paths](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/about-western-sydney-international-nancy-bird-walton-airport/western-sydney-international-nancy-bird-walton-airport-flight-paths)
 
             *   [Aircraft noise](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/aircraft-noise)
                 *   [Aircraft noise regulations](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/aircraft-noise/aircraft-noise-regulations)
@@ -1536,6 +1542,15 @@ _Aboriginal and Torres Strait Islander people are advised that this website may 
             *   [Townsville Airport](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/pfas-airports-investigation-program/townsville-airport)
 
     *   [Western Sydney International Airport](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/airports/about-western-sydney-international-nancy-bird-walton-airport)
+        *   [WSI Environmental Impact Statement](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/western-sydney-international-airport/wsi-environmental-impact-statement)
+            *   [Draft Environmental Impact Statement 1985](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/western-sydney-international-airport/wsi-environmental-impact-statement/draft-environmental-impact-statement-1985)
+            *   [Draft Environmental Impact Statement 1997 to 1999](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/western-sydney-international-airport/wsi-environmental-impact-statement/draft-environmental-impact-statement-1997-1999)
+            *   [Draft Environmental Impact Statement 2015](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/western-sydney-international-airport/wsi-environmental-impact-statement/draft-environmental-impact-statement-2015)
+            *   [Draft Environmental Impact Statement—2023](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/western-sydney-international-airport/wsi-environmental-impact-statement/draft-environmental-impact-statement-2023)
+            *   [Environmental Impact Statement 2016](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/western-sydney-international-airport/wsi-environmental-impact-statement/environmental-impact-statement-2016)
+            *   [Final Environmental Impact Statement—2024](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/western-sydney-international-airport/wsi-environmental-impact-statement/final-environmental-impact-statement-2024)
+            *   [Supplement to the Draft Environmental Impact Statement 1999](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/western-sydney-international-airport/wsi-environmental-impact-statement/supplement-draft-environmental-impact-statement-1999)
+
     *   [Brisbane 2032 Olympic and Paralympic Games](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/brisbane-2032-olympic-paralympic-games)
     *   [Freight](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/freight)
         *   [Air freight](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/freight/air-freight)
@@ -2307,7 +2322,7 @@ _Aboriginal and Torres Strait Islander people are advised that this website may 
         *   [Community radio](https://www.infrastructure.gov.au/media-technology-communications/radio/community-radio)
         *   [Digital radio](https://www.infrastructure.gov.au/media-technology-communications/radio/digital-radio)
 
-    *   [Spectrum](https://www.infrastructure.gov.au/media-communications-arts/spectrum)
+    *   [Spectrum](https://www.infrastructure.gov.au/media-communications/spectrum)
         *   [5G and EME](https://www.infrastructure.gov.au/media-communications-arts/spectrum/5g-and-eme)
             *   [The Science of Safe Connection](https://www.infrastructure.gov.au/media-communications-arts/spectrum/5g-and-eme/science-safe-connection)
             *   [Researched](https://www.infrastructure.gov.au/media-communications-arts/spectrum/5g-and-eme/researched)
@@ -2335,15 +2350,14 @@ _Aboriginal and Torres Strait Islander people are advised that this website may 
 
         *   [Interference to radio communications](https://www.infrastructure.gov.au/media-technology-communications/spectrum/interference-radio-communications)
         *   [International radiocommunications](https://www.infrastructure.gov.au/media-communications/spectrum/international-radiocommunications)
-        *   [Spectrum allocations](https://www.infrastructure.gov.au/media-communications-arts/spectrum/spectrum-allocations)
-            *   [26 GHz Band](https://www.infrastructure.gov.au/media-communications-arts/spectrum/spectrum-allocations/26-ghz-band)
-            *   [3.4-4.0 GHz Band](https://www.infrastructure.gov.au/media-communications-arts/spectrum/spectrum-allocations/34-40-ghz-band)
-            *   [3.6 GHz Band](https://www.infrastructure.gov.au/media-communications-arts/spectrum/spectrum-allocations/36-ghz-band)
-            *   [850/900 MHz Band](https://www.infrastructure.gov.au/media-communications-arts/spectrum/spectrum-allocations/850900-mhz-band)
-            *   [Multiband residual lots auction](https://www.infrastructure.gov.au/media-communications-arts/spectrum/spectrum-allocations/multiband-residual-lots-auction)
+        *   [Spectrum allocations](https://www.infrastructure.gov.au/media-communications/spectrum/spectrum-allocations)
+            *   [2 GHz mobile-satellite service](https://www.infrastructure.gov.au/media-communications/spectrum/spectrum-allocations/2-ghz-mobile-satellite-service)
+                *   [Ministerial Policy Statement for the Universal Outdoor Mobile Obligation](https://www.infrastructure.gov.au/media-communications/spectrum/spectrum-allocations/2-ghz-mobile-satellite-service/ministerial-policy-statement-universal-outdoor-mobile-obligation)
 
-        *   [Spectrum reform](https://www.infrastructure.gov.au/media-technology-communications/spectrum/spectrum-reform)
-            *   [Spectrum review](https://www.infrastructure.gov.au/media-communications/spectrum/spectrum-reform/spectrum-review)
+            *   [26 GHz Band](https://www.infrastructure.gov.au/media-communications-arts/spectrum/spectrum-allocations/26-ghz-band)
+            *   [3.4-4.0 GHz Band](https://www.infrastructure.gov.au/media-communications/spectrum/spectrum-allocations/34-40-ghz-band)
+            *   [850/900 MHz Band](https://www.infrastructure.gov.au/media-communications-arts/spectrum/spectrum-allocations/850900-mhz-band)
+            *   [Expiring spectrum licences](https://www.infrastructure.gov.au/media-communications/spectrum/spectrum-allocations/expiring-spectrum-licences)
 
     *   [5G and EME](https://www.infrastructure.gov.au/media-technology-communications/spectrum/5g-eme)
     *   [Television](https://www.infrastructure.gov.au/media-communications/television)
