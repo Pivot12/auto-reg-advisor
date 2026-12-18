@@ -1,8 +1,8 @@
-Title: Vehicle design regulation
+Title: Vehicle design regulation | Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts
 
 URL Source: https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation
 
-Published Time: Wed, 16 Dec 2026 12:48:57 GMT
+Published Time: Fri, 18 Dec 2026 06:22:56 GMT
 
 Markdown Content:
 [Skip to main content](https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation#main-content)
@@ -782,6 +782,7 @@ Mobile MENU
                 *   [Norfolk Island Governance Committee](https://www.infrastructure.gov.au/territories-regions/territories/norfolk-island/norfolk-island-governance-administration/norfolk-island-governance-committee)
                 *   [Norfolk Island Legal Aid program](https://www.infrastructure.gov.au/territories-regions-cities/territories/norfolk-island/governance-administration/legal-aid-program)
                 *   [Norfolk Island Regional Council](https://www.infrastructure.gov.au/territories-regions-cities/territories/norfolk-island/governance-administration/regional-council)
+                *   [Norfolk Island Transition Assembly](https://www.infrastructure.gov.au/territories-regions/territories/norfolk-island/norfolk-island-governance-administration/norfolk-island-transition-assembly)
                 *   [Norfolk Island Vocational Education and Training (VET)](https://www.infrastructure.gov.au/territories-regions-cities/territories/norfolk-island/governance-administration/vocational-education-training)
                 *   [Norfolk Island's economy](https://www.infrastructure.gov.au/territories-regions-cities/territories/norfolk-island/governance-administration/economy)Expand _Norfolk Island's economy_ sub menu
                     *   [Commonwealth Grants Commission 2019 Norfolk Island Inquiry](https://www.infrastructure.gov.au/territories-regions-cities/territories/norfolk-island/governance-administration/economy/cgc-2019-inquiry)
@@ -2026,6 +2027,7 @@ _Aboriginal and Torres Strait Islander people are advised that this website may 
                 *   [Norfolk Island Governance Committee](https://www.infrastructure.gov.au/territories-regions/territories/norfolk-island/norfolk-island-governance-administration/norfolk-island-governance-committee)
                 *   [Norfolk Island Legal Aid program](https://www.infrastructure.gov.au/territories-regions-cities/territories/norfolk-island/governance-administration/legal-aid-program)
                 *   [Norfolk Island Regional Council](https://www.infrastructure.gov.au/territories-regions-cities/territories/norfolk-island/governance-administration/regional-council)
+                *   [Norfolk Island Transition Assembly](https://www.infrastructure.gov.au/territories-regions/territories/norfolk-island/norfolk-island-governance-administration/norfolk-island-transition-assembly)
                 *   [Norfolk Island Vocational Education and Training (VET)](https://www.infrastructure.gov.au/territories-regions-cities/territories/norfolk-island/governance-administration/vocational-education-training)
                 *   [Norfolk Island's economy](https://www.infrastructure.gov.au/territories-regions-cities/territories/norfolk-island/governance-administration/economy)
                     *   [Commonwealth Grants Commission 2019 Norfolk Island Inquiry](https://www.infrastructure.gov.au/territories-regions-cities/territories/norfolk-island/governance-administration/economy/cgc-2019-inquiry)
