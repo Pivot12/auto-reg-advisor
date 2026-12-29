@@ -115,7 +115,7 @@ Our Dangerous Goods Office is the UK authority for the certification of packagin
 
 ![Image 18](https://www.vehicle-certification-agency.gov.uk/wp-content/themes/vca/images/image-mask-home.png)
 
-![Image 19: Fuel Consumption and CO<sub>2</sub>](https://www.vehicle-certification-agency.gov.uk/wp-content/uploads/2020/01/cars-vans-emissions.jpg)
+![Image 19: Fuel Consumption and CO&lt;sub&gt;2&lt;/sub&gt;](https://www.vehicle-certification-agency.gov.uk/wp-content/uploads/2020/01/cars-vans-emissions.jpg)
 
 [Fuel Consumption and CO 2](https://www.vehicle-certification-agency.gov.uk/fuel-consumption-co2/)
 We have developed databases listing most of the cars and new vans available for sale in the UK. Follow the link below for more information on using the databases, and the other related services to industry offered by us.

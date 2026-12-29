@@ -9,11 +9,11 @@ Markdown Content:
 
 [![Image 2: To Page Text](https://www.mlit.go.jp/common/000236322.png)](https://www.mlit.go.jp/en/#contents)
 
-![Image 3: textsize](https://www.mlit.go.jp/common/000236365.png)[![Image 4: Enlarge](https://www.mlit.go.jp/common/000236323.png)](javascript:void(0);)[![Image 5: Enlarge](https://www.mlit.go.jp/common/000236323.png)](javascript:void(0);)
+![Image 3: textsize](https://www.mlit.go.jp/common/000236365.png)[![Image 4: Enlarge](https://www.mlit.go.jp/common/000236323.png)](javascript:void%280%29;)[![Image 5: Enlarge](https://www.mlit.go.jp/common/000236323.png)](javascript:void%280%29;)
 
 [![Image 6: Japanese](https://www.mlit.go.jp/common/000236324.png)](https://www.mlit.go.jp/index_old.html)
 
-[×](javascript:void(0) "検索ボックスをクリア")
+[×](javascript:void%280%29 "検索ボックスをクリア")
 
 *   [Home](https://www.mlit.go.jp/en/index.html)
 *   [About MLIT](https://www.mlit.go.jp/common/002009971.pdf)
